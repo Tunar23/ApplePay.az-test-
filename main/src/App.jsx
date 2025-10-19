@@ -1,0 +1,23 @@
+import Features from "./components/Features";
+import IntroSection from "./components/IntroSection";
+import Testimonials from "./components/Testimonials";
+import WorkFlow from "./components/WorkFlow";
+import Footer from "./layout/Footer";
+import Navbar from "./layout/Navbar";
+
+function App() {
+  return (
+    <>
+      <Navbar />
+      <div className="max-w-7xl mx-auto pt-20 px-6">
+        <IntroSection />
+        <Features />
+        <WorkFlow />
+        <Testimonials />
+        <Footer />
+      </div>
+    </>
+  );
+}
+
+export default App;
